@@ -1,0 +1,22 @@
+#BlueJ class context
+#Mon Dec 28 12:54:57 NPT 2026
+comment0.target=RegularMember
+comment0.text=create a class regularmember extends with gymmember abstract class name as gymmember\r\nall attributes (variable)having different data types stored in gymmember\r\n
+comment1.params=id name location phone email gender DOB membershipstartDate refferralSource
+comment1.target=RegularMember(int, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)
+comment10.params=newPlan
+comment10.target=java.lang.String upgradePlan(java.lang.String)
+comment10.text=public String upgradePlan(){\r\n    if(\!isEligibleForUpgrade){\r\n    return "upgrade not allowed\:";\r\n\r\n    }\r\n    plan\=plan;\r\n    price\=price;\r\n    return "Updated successfully."+plan;\r\n\r\n            \r\n}
+comment11.params=planName
+comment11.target=double getPlanPrice(java.lang.String)
+comment12.target=void revertRegularMember()
+comment13.target=java.lang.String display()
+comment2.target=int getattendanceLimit()
+comment3.target=boolean getisEligibleForUpgrade()
+comment4.target=java.lang.String getremovalReason()
+comment5.target=java.lang.String getreferralSource()
+comment6.target=java.lang.String getplan()
+comment7.target=double getprice()
+comment8.target=void markAttendance()
+comment9.target=double getPlanPrice()
+numComments=14

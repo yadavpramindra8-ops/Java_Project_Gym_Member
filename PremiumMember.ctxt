@@ -1,0 +1,18 @@
+#BlueJ class context
+#Mon Dec 28 12:54:57 NPT 2026
+comment0.target=PremiumMember
+comment0.text=create a class premiummember extends with gymmember abstract class name as gymmember\r\nall attributes (variable)having different data types stored in gymmember\r\n
+comment1.params=id name location phone email gender DOB membershipStartdate personalTrainer
+comment1.target=PremiumMember(int, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)
+comment10.target=void markAttendance()
+comment11.target=java.lang.String display()
+comment2.target=double getPrice()
+comment3.target=java.lang.String getpersonalTrainer()
+comment4.target=boolean getisFullPayment()
+comment5.target=double getpaidAmount()
+comment6.target=double getdiscountAmount()
+comment7.params=amount
+comment7.target=java.lang.String payDueAmount(double)
+comment8.target=java.lang.String calculateDiscount()
+comment9.target=void revertPremiumMember()
+numComments=12

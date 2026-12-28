@@ -1,0 +1,23 @@
+#BlueJ class context
+#Mon Dec 28 12:54:31 NPT 2026
+comment0.target=GymMember
+comment0.text=abstract class name as gymmember\r\nall attributes (variable)having different data types stored in gymmember\r\n
+comment1.params=id name location phone email gender DOB membershipstartdate
+comment1.target=GymMember(int, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)
+comment10.target=int getattendance()
+comment11.target=double getloyaltyPoints()
+comment12.target=boolean getactiveStatus()
+comment13.target=void markAttendance()
+comment14.target=void activateMembership()
+comment15.target=void deactivateMembership()
+comment16.target=void resetMember()
+comment17.target=java.lang.String display()
+comment2.target=int getid()
+comment3.target=java.lang.String getname()
+comment4.target=java.lang.String getlocation()
+comment5.target=java.lang.String getphone()
+comment6.target=java.lang.String getemail()
+comment7.target=java.lang.String getgender()
+comment8.target=java.lang.String getDOB()
+comment9.target=java.lang.String getmembershipstartdate()
+numComments=18
